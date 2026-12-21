@@ -1,0 +1,46 @@
+<!-- AURORA POST — built in-window 2026-12-20 by builder C (screens, input, audio & main loop). -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>AURORA POST — Svalbard Night Mail Flight</title>
+<meta name="description" content="AURORA POST: fly the aurora-lit Svalbard night mail run. Thread beacon rings to charge heated wings, manage icing, battery, fuel and hull across 14 sorties, then grease the landing for an S grade.">
+<meta name="theme-color" content="#040b1e">
+<meta name="color-scheme" content="dark">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #040b1e;
+  }
+  #game {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+    height: 100dvh;
+    background: #040b1e;
+    touch-action: none;
+    outline: none;
+    cursor: crosshair;
+  }
+  #game:focus-visible {
+    outline: 2px solid #7fe7c4;
+    outline-offset: -2px;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" tabindex="0" role="application"
+  aria-label="AURORA POST, a Svalbard night mail flight game. On the sortie board use Up and Down arrows to choose a mission, Enter to take off, H for the hangar. In flight use arrow keys or WASD to pitch and bank, R and F for throttle, Space to brake, G for flaps, C to switch chase and cockpit cameras, P to pause, M to mute, R to refly after landing, and Escape to return to the board. Thread the glowing beacon rings to charge your heated wings before icing wins."></canvas>
+<noscript>
+  <p style="color:#eaf4ff;font-family:system-ui,sans-serif;text-align:center;padding:2rem">
+    AURORA POST needs JavaScript to fly the night mail. Please enable it and reload.
+  </p>
+</noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
